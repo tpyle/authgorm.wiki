@@ -33,4 +33,4 @@ Because keys and refresh-token state live in the database, every instance of a s
 - [`examples/postgres`](https://github.com/tpyle/authgorm/blob/trunk/examples/postgres/main.go): an HTTP API on PostgreSQL that can run as several instances.
 - [`passkeygorm/examples/server`](https://github.com/tpyle/authgorm/blob/trunk/passkeygorm/examples/server/main.go): password and passkey login in a browser, all state in SQLite.
 
-Passkey support (`github.com/tpyle/auth/passkey`) lives in the separate [`passkeygorm`](Passkeys) module, so services without passkeys don't need Go 1.27 or a WebAuthn library.
+Passkey support (`github.com/tpyle/auth/passkey`) lives in the separate [`passkeygorm`](Passkeys) module, so services without passkeys don't need a WebAuthn library.
